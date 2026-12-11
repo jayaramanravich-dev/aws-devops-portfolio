@@ -1,0 +1,5 @@
+aws_region = "ap-south-1"
+cluster_name = "portfolio-eks"
+kubernetes_version = "1.30"
+vpc_id = "vpc-xxxxxxxx"
+subnet_ids = ["subnet-xxxxxxxx", "subnet-yyyyyyyy"]
